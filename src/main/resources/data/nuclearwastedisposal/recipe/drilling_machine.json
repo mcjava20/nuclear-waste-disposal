@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    " P ",
+    " C "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_block"
+    },
+    "P": {
+      "item": "mekanism:ultimate_pressurized_tube"
+    },
+    "C": {
+      "item": "minecraft:yellow_concrete"
+    }
+  },
+  "result": {
+    "id": "nuclearwastedisposal:drilling_machine",
+    "count": 1
+  }
+}

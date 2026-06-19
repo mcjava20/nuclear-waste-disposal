@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "nuclearwastedisposal:block/drilling_machine",
+      "rotation": [0, 0, 0]
+    },
+    "facing=east": {
+      "model": "nuclearwastedisposal:block/drilling_machine",
+      "rotation": [0, 90, 0]
+    },
+    "facing=south": {
+      "model": "nuclearwastedisposal:block/drilling_machine",
+      "rotation": [0, 180, 0]
+    },
+    "facing=west": {
+      "model": "nuclearwastedisposal:block/drilling_machine",
+      "rotation": [0, 270, 0]
+    }
+  }
+}
